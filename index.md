@@ -20,7 +20,7 @@ steps:
   - title: "Shoot"
     text: "Street, machines and small ordinary things. Occasionally blurry."
 
-note_bold: "Currently teaching robots how to touch grass while keeping my hardware from plotting against me."
+note_bold: "Teaching robots how to touch grass & working overtime just to stop my hardware from plotting against me .."
 note: "Severely allergic to LinkedIn buzzwords—strictly here for weird side quests, burning circuits, & good problems."
 ask: "Ask me about: robots, cameras, sci-fi, why my robot fell over."
 cta_label: "Say hi"
