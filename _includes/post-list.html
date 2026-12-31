@@ -19,24 +19,17 @@
     {%- assign clean_body = clean_body | split: '</style>' | last -%}
   {%- endif -%}
   {%- assign clean_snippet = clean_body | strip_html | normalize_whitespace | truncatewords: 28 -%}
+  {%- assign summary = post.description | default: clean_snippet -%}
 
-  <article class="feed-item">
-    <div class="feed-text">
-      <div class="feed-date">
-        <svg aria-hidden="true" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-          <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
-          <line x1="16" y1="2" x2="16" y2="6"></line>
-          <line x1="8" y1="2" x2="8" y2="6"></line>
-          <line x1="3" y1="10" x2="21" y2="10"></line>
-        </svg>
-        {% include post-date.html date=post.date %}
-      </div>
-      <h2 class="feed-title"><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h2>
-      <p class="feed-excerpt">{{ clean_snippet }}</p>
-    </div>
+  <article class="card{% if post_img and post_img != "" %} has-image{% endif %}">
     {%- if post_img and post_img != "" -%}
-      <img class="feed-thumb" src="{{ post_img }}" alt="" loading="lazy">
+      <img src="{{ post_img }}" alt="">
     {%- endif -%}
+    <div class="card-text">
+      <p class="meta">{% include post-date.html date=post.date %} · {% include read-time.html content=post.content %}</p>
+      <h2><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h2>
+      <p>{{ summary | escape_once }}</p>
+    </div>
   </article>
 {%- endfor -%}
 </div>

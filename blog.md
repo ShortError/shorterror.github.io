@@ -1,7 +1,5 @@
 ---
-layout: page
+layout: blog
 title: "What’s on My Mind?"
 permalink: /blog/
 ---
-
-{% include post-list.html %}
