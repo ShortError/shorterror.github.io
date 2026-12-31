@@ -97,7 +97,7 @@ html[data-theme="light"] .icon-sun { display: block; }
 
 /* Title block */
 .top { padding: 28px 0 56px; }
-.eyebrow { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; color: var(--green); font-size: 15px; }
+.eyebrow { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; color: var(--green); font-size: 14px; }
 .badge { padding: 4px 10px; background: #8ff01f; color: #14200a; }
 h1 { margin-top: 12px; font-size: clamp(36px, 10.2vw, 48px); font-weight: 850; line-height: 1.04; letter-spacing: -0.035em; }
 h1 .green { display: inline; }
@@ -108,8 +108,8 @@ h1.long { margin-top: 20px; font-size: clamp(31px, 7vw, 48px); line-height: 1.1;
 .rows { padding: 0; list-style: none; border-top: 1px solid var(--line); }
 .row { position: relative; display: flex; align-items: center; gap: 24px; padding: 20px 0; border-bottom: 1px solid var(--line); }
 .row > div { flex: 1; }
-.num { flex: none; width: 68px; color: var(--green); font-size: 44px; font-weight: 850; line-height: 1; letter-spacing: -0.03em; }
-.row h2 { font-size: 22px; font-weight: 800; line-height: 1.2; letter-spacing: -0.02em; }
+.num { flex: none; width: 68px; color: var(--green); font-size: 40px; font-weight: 850; line-height: 1; letter-spacing: -0.03em; }
+.row h2 { font-size: 20px; font-weight: 800; line-height: 1.2; letter-spacing: -0.02em; }
 .row p { margin-top: 4px; color: var(--muted); line-height: 1.5; }
 
 .home .rows { margin: auto 0; }
