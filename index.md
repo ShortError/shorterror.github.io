@@ -6,7 +6,7 @@ eyebrow: "Hello, I'm ShortError"
 badge: "Quick learner"
 headline: "I build physical AI."
 headline_green: "I write, shoot & ship."
-intro: "breaking robots, confusing sensors & crashing simulations <span>(my favorite debugging tool is still a screwdriver)</span>. I write down what I learn so I don't forget it tomorrow, photograph random things I notice, and pick up new tools embarrassingly fast."
+intro: "breaking robots, confusing sensors & crashing simulations <span>(favorite IDE is still a screwdriver)</span>. I write down what I learn so I don't forget it tomorrow, photograph random things I notice & pick up new tools embarrassingly fast."
 
 steps:
   - title: "Build"
