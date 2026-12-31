@@ -2,7 +2,18 @@
 layout: page
 ---
 
-Welcome to my personal website.
+{% comment %}
+Add your introduction under the heading below, for example:
+who you are, your skills, or what you are currently working on.
+{% endcomment %}
 
-### What I Do
-Write a short introduction about yourself, your skills, or what you are currently working on.
+<section class="intro">
+  <h1>Welcome to my personal website.</h1>
+</section>
+
+<div class="section-head">
+  <h2>Recent posts</h2>
+  <a href="{{ '/blog/' | relative_url }}">All posts</a>
+</div>
+
+{% include post-list.html limit=3 %}
