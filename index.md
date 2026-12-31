@@ -20,8 +20,8 @@ steps:
   - title: "Shoot"
     text: "Street, machines and small ordinary things. Occasionally blurry."
 
-note_bold: "Currently learning physical AI in public."
-note: "Open to internships, freelance and good problems."
+note_bold: "Currently teaching robots how to touch grass while keeping my hardware from plotting against me."
+note: "Severely allergic to LinkedIn buzzwords—strictly here for weird side quests, burning circuits, & good problems."
 ask: "Ask me about: robots, cameras, sci-fi, why my robot fell over."
 cta_label: "Say hi"
 cta_url: "https://github.com/ShortError"
