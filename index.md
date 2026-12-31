@@ -1,21 +1,28 @@
 ---
 layout: home
 
-# Everything on the front page is here. Change the text between the quotes.
-eyebrow: "Option 1"
-badge: "Easy"
-headline: "GitHub"
-headline_green: "Pages"
-intro: "Upload your HTML to a repo, switch on Pages."
+# Front page copy. Change the text between the quotes.
+eyebrow: "Hello, I'm ShortError"
+badge: "Quick learner"
+headline: "I build physical AI."
+headline_green: "I write, shoot & ship."
+intro: "Developer playing with robots, sensors and simulation. I write what I learn, photograph what I notice, and pick up new tools embarrassingly fast."
 
 steps:
-  - title: "Create a repo"
-    text: "Upload index.html and your files"
-  - title: "Settings → Pages"
-    text: "Pick the main branch, click Save"
-  - title: "It's live"
-    text: "yourname.github.io"
+  - title: "Build"
+    text: "Robots, perception and simulation — idea to working demo."
+    link_label: "GitHub"
+    link_url: "https://github.com/ShortError"
+  - title: "Write"
+    text: "Plain-English posts on physical AI and learning in public."
+    link_label: "Read the blog"
+    link_url: "/blog/"
+  - title: "Shoot"
+    text: "Street, machines and small ordinary things. Occasionally blurry."
 
-note_bold: "Free for public repos."
-note: "Best for: portfolios and resumes."
+note_bold: "Currently learning physical AI in public."
+note: "Open to internships, freelance and good problems."
+ask: "Ask me about: robots, cameras, sci-fi, why my robot fell over."
+cta_label: "Say hi"
+cta_url: "https://github.com/ShortError"
 ---

@@ -14,13 +14,28 @@ layout: default
     <div>
       <h2>{{ step.title | escape }}</h2>
       <p>{{ step.text | escape }}</p>
+      {%- if step.link_label and step.link_url %}
+      {%- assign link_url = step.link_url %}
+      {%- unless link_url contains ':' %}{% assign link_url = link_url | relative_url %}{% endunless %}
+      <a class="row-link" href="{{ link_url }}">{{ step.link_label | escape }} <span aria-hidden="true">→</span></a>
+      {%- endif %}
     </div>
   </li>
   {%- endfor %}
 </ol>
 
 <div class="note">
-  <p><strong>{{ page.note_bold | escape }}</strong></p>
-  <p>{{ page.note | escape }}</p>
+  <div>
+    <p><strong>{{ page.note_bold | escape }}</strong></p>
+    <p>{{ page.note | escape }}</p>
+    {%- if page.ask %}
+    <p class="ask">{{ page.ask | escape }}</p>
+    {%- endif %}
+  </div>
+  {%- if page.cta_label and page.cta_url %}
+  {%- assign cta_url = page.cta_url %}
+  {%- unless cta_url contains ':' %}{% assign cta_url = cta_url | relative_url %}{% endunless %}
+  <a class="cta" href="{{ cta_url }}">{{ page.cta_label | escape }} <span aria-hidden="true">→</span></a>
+  {%- endif %}
 </div>
 {{ content }}

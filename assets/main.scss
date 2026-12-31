@@ -111,10 +111,16 @@ h1.long { margin-top: 20px; font-size: clamp(31px, 7vw, 36px); line-height: 1.1;
 .num { flex: none; width: 68px; color: var(--green); font-size: 40px; font-weight: 850; line-height: 1; letter-spacing: -0.03em; }
 .row h2 { font-size: 20px; font-weight: 800; line-height: 1.2; letter-spacing: -0.02em; }
 .row p { margin-top: 4px; color: var(--muted); line-height: 1.5; }
+.row-link { display: inline-block; margin-top: 8px; padding: 4px 0; font-family: "JetBrains Mono", Menlo, Consolas, monospace; font-size: 13px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; text-decoration: none; }
+.row-link:hover { text-decoration: underline; }
 
 .home .rows { margin: auto 0; }
-.note { padding: 56px 0 36px; color: var(--muted); font-size: 20px; line-height: 1.5; }
+.note { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 12px 24px; padding: 56px 0 36px; color: var(--muted); font-size: 20px; line-height: 1.5; }
+.note > div { flex: 1 1 320px; }
 .note strong { color: var(--text); }
+.note .ask { margin-top: 10px; font-size: 16px; }
+.note .cta { flex: none; padding: 8px 0; font-family: "JetBrains Mono", Menlo, Consolas, monospace; font-size: 14px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; text-decoration: none; white-space: nowrap; }
+.note .cta:hover { text-decoration: underline; }
 
 .post-row { align-items: flex-start; padding: 26px 0; }
 .post-row h2 { font-size: 20px; }
