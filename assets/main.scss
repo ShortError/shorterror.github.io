@@ -99,7 +99,7 @@ html[data-theme="light"] .icon-sun { display: block; }
 .top { padding: 28px 0 56px; }
 .eyebrow { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; color: var(--green); font-size: 14px; }
 .badge { padding: 4px 10px; background: #8ff01f; color: #14200a; }
-h1 { margin-top: 12px; font-size: clamp(36px, 10.2vw, 48px); font-weight: 850; line-height: 1.04; letter-spacing: -0.035em; }
+h1 { margin-top: 12px; font-size: clamp(36px, 10.2vw, 42px); font-weight: 850; line-height: 1.04; letter-spacing: -0.035em; }
 h1 .green { display: inline; }
 h1.long { margin-top: 20px; font-size: clamp(31px, 7vw, 36px); line-height: 1.1; text-wrap: balance; }
 .intro { margin-top: 14px; color: var(--text); font-size: clamp(17px, 3.4vw, 20px); font-weight: 600; line-height: 1.4; }
