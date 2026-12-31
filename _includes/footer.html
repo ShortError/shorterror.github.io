@@ -1,6 +1,6 @@
 <footer class="site-footer">
-  <div class="wrapper">
-    <p>© 2026 {{ site.title | escape }}. Built with GitHub Pages.</p>
-    <a href="https://github.com/ShortError">GitHub</a>
-  </div>
+  <a href="https://github.com/ShortError">@{{ site.title | escape }}</a>
+  {% if page.layout == "home" %}<a class="green" href="{{ '/blog/' | relative_url }}">Blog <span aria-hidden="true">→</span></a>
+  {% elsif page.layout == "post" %}<a class="green" href="{{ '/blog/' | relative_url }}"><span aria-hidden="true">←</span> All posts</a>
+  {% else %}<a class="green" href="{{ '/' | relative_url }}"><span aria-hidden="true">←</span> Home</a>{% endif %}
 </footer>

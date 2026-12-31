@@ -1,13 +1,12 @@
 ---
 layout: default
 ---
-<article class="reading">
-  <header class="post-header">
-    <p class="meta">{% include post-date.html date=page.date %} · {% include read-time.html content=content %}</p>
-    <h1 class="post-title">{{ page.title | escape }}</h1>
+<article>
+  <header class="top">
+    <p class="eyebrow">{% include post-date.html date=page.date %} <span class="badge">{% include read-time.html content=content %}</span></p>
+    <h1 class="long">{{ page.title | escape }}</h1>
   </header>
   <div class="post-content">
 {{ content }}
   </div>
-  <a class="back-link" href="{{ '/blog/' | relative_url }}">← All posts</a>
 </article>

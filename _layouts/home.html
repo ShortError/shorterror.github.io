@@ -1,26 +1,26 @@
 ---
 layout: default
 ---
-<section class="hero">
-  <div class="wrapper">
-    <h1>{{ page.headline | escape }}</h1>
-    <p>{{ page.intro | escape }}</p>
-    <a class="button" href="{{ '/blog/' | relative_url }}">Read the blog</a>
-  </div>
-  {% include plot.html %}
-</section>
+<header class="top">
+  <p class="eyebrow">{{ page.eyebrow | escape }} <span class="badge">{{ page.badge | escape }}</span></p>
+  <h1>{{ page.headline | escape }} <span class="green">{{ page.headline_green | escape }}</span></h1>
+  <p class="intro">{{ page.intro | escape }}</p>
+</header>
 
-<section class="wrapper about">
-  <h2>About me</h2>
-  <div class="about-text">
+<ol class="rows">
+  {%- for step in page.steps %}
+  <li class="row">
+    <span class="num" aria-hidden="true">{% if forloop.index < 10 %}0{% endif %}{{ forloop.index }}</span>
+    <div>
+      <h2>{{ step.title | escape }}</h2>
+      <p>{{ step.text | escape }}</p>
+    </div>
+  </li>
+  {%- endfor %}
+</ol>
+
+<div class="note">
+  <p><strong>{{ page.note_bold | escape }}</strong></p>
+  <p>{{ page.note | escape }}</p>
+</div>
 {{ content }}
-  </div>
-</section>
-
-<section class="wrapper latest">
-  <div class="section-head">
-    <h2>Latest from the blog</h2>
-    <a href="{{ '/blog/' | relative_url }}">All posts</a>
-  </div>
-  {% include post-list.html limit=2 %}
-</section>

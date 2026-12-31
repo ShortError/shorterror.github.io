@@ -1,10 +1,8 @@
 ---
 layout: default
 ---
-<header class="band">
-  <div class="wrapper"><h1>{{ page.title | escape }}</h1></div>
-  {% include plot.html %}
+<header class="top">
+  <p class="eyebrow">Blog <span class="badge">{{ site.posts.size }} {% if site.posts.size == 1 %}post{% else %}posts{% endif %}</span></p>
+  <h1>{{ page.headline | escape }} <span class="green">{{ page.headline_green | escape }}</span></h1>
 </header>
-<div class="wrapper posts">
 {% include post-list.html %}
-</div>
